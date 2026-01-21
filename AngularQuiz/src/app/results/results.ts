@@ -12,15 +12,18 @@ export class Results {
 
   totalScore: number = 0;
   resultStatus: string = "" 
+  col:string="";
    constructor(public router: Router, public totalService: ResultsService ) {
     
   }
   ngOnInit():void{
 this.totalScore = this.totalService.countNumber();
 if (this.totalScore > 2) {
-  this.resultStatus = "Passed!"
+  this.resultStatus = "Passed!";
+  this.col = "Green";
 }else{
-  this.resultStatus = "Failed!"
+  this.resultStatus = "Failed!";
+  this.col = "Red";
 }
 
 
