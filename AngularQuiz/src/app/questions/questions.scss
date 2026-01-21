@@ -1,0 +1,50 @@
+.card{
+    width: 650px;
+    height: 350px;
+    background-color: rgb(220, 235, 179);
+    border-radius: 7px;
+
+}
+.container{
+    width: 99vw;
+    height: 90vh;
+   display: flex; 
+   justify-content: center; 
+    align-items: center; 
+    background-color: rgb(177, 177, 105);
+    margin-top: 20px;
+} /* full screen width */ 
+h1{
+    text-align: center;
+    color: rgb(131, 112, 112);
+}
+p{
+    margin-left: 80px;
+    font-size: 18px;
+}
+label{
+    font-size: 12px;
+    margin-left: 80px;
+}
+
+button{
+    display: block;
+    margin: 0 auto;
+    width: 120px;
+    height: 30px;
+    border-radius: 7px;
+    color: white;
+    background-color: blue;
+    font-size: 15px;
+    margin-top: 85px;
+}
+button:hover{
+    background-color: green;
+    cursor: pointer;
+}
+
+.mySelect{
+    width: 500px;
+        margin-left: 80px;
+
+}

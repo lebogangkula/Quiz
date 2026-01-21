@@ -1,0 +1,23 @@
+
+<div class="container">
+    <div class="card-group">
+        <div class="card">
+<br>
+
+            <h1>Question 1.<span>{{quizNumber}}</span></h1>
+            <label><span>{{quizNumber}}</span> of 5</label>
+           <p>{{question}} </p>
+           
+           <select #mySelect class="mySelect">
+                <option value="{{opt1}}">{{opt1}}</option> 
+                <option value="{{opt2}}">{{opt2}}</option> 
+                <option value="{{opt3}}">{{opt3}}</option>
+                <option value="{{opt4}}">{{opt4}}</option>
+            </select>
+            <br>
+            <br>
+            <button (click)="nextQuest(mySelect.value)">Next</button>
+        </div>
+    </div>
+
+</div>
